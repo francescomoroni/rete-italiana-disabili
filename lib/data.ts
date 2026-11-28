@@ -44,6 +44,31 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
+    id: 'castelporziano',
+    slug: 'castelporziano',
+    title: 'Alla scoperta della Tenuta Presidenziale di Castelporziano',
+    category: 'Cultura',
+    categoryColor: 'sky',
+    tags: ['cultura', 'inclusione', 'comunità'],
+    year: '2026',
+    location: 'Tenuta Presidenziale di Castelporziano',
+    description:
+      'Una mattinata speciale tra sale storiche, opere d’arte e scorci ricchi di storia, per fare comunità e sentirsi protagonisti della bellezza.',
+    image: '/images/projects/castelporziano/castelporziano.webp',
+    href: '/progetti/castelporziano',
+    featured: true,
+    fullDescription: [
+      'Il gruppo di Rete Italiana Disabili APS ha trascorso una mattinata speciale alla Tenuta Presidenziale di Castelporziano, immerso tra sale storiche, opere d’arte e scorci ricchi di storia.',
+      'Per la nostra associazione vivere questi luoghi significa andare oltre la semplice visita: è un’occasione preziosa per fare comunità, superare ogni distanza e sentirsi protagonisti della bellezza che ci circonda. Ringraziamo di cuore il Presidente della Repubblica Sergio Mattarella per l’ospitalità e tutti coloro che ci hanno guidato con straordinaria cura e attenzione.',
+    ],
+    gallery: [
+      {
+        src: '/images/projects/castelporziano/castelporziano.webp',
+        alt: 'Alla scoperta della Tenuta Presidenziale di Castelporziano',
+      },
+    ],
+  },
+  {
     id: 'ecosistemi-di-cura',
     slug: 'ecosistemi-di-cura',
     title: 'Ecosistemi di Cura 2027',
@@ -685,6 +710,25 @@ export const PROJECTS: Project[] = [
 
 export const EVENTS = [
   {
+    id: 'castelporziano',
+    title: 'Alla scoperta della Tenuta Presidenziale di Castelporziano',
+    eyebrow: 'Visita culturale',
+    date: '2026-11-01',
+    dateLabel: 'Novembre 2026',
+    time: 'Mattinata di visita',
+    location: 'Tenuta Presidenziale di Castelporziano',
+    type: 'Cultura',
+    description:
+      'Il gruppo di Rete Italiana Disabili APS ha trascorso una mattinata speciale alla Tenuta Presidenziale di Castelporziano, immerso tra sale storiche, opere d’arte e scorci ricchi di storia.\n\nPer la nostra associazione vivere questi luoghi significa andare oltre la semplice visita: è un’occasione preziosa per fare comunità, superare ogni distanza e sentirsi protagonisti della bellezza che ci circonda. Ringraziamo di cuore il Presidente della Repubblica Sergio Mattarella per l’ospitalità e tutti coloro che ci hanno guidato con straordinaria cura e attenzione.',
+    image: '/images/projects/castelporziano/castelporziano.webp',
+    imageAlt:
+      'Il gruppo di Rete Italiana Disabili APS in visita alla Tenuta Presidenziale di Castelporziano',
+    featured: true,
+    ctaPrimary: { label: 'Scopri di più', href: '/progetti/castelporziano' },
+    upcoming: true,
+    showOnHome: true,
+  },
+  {
     id: 'ecosistemi-di-cura-2027',
     title: 'Ecosistemi di Cura 2027',
     eyebrow: 'Partnership',
@@ -786,7 +830,7 @@ export const EVENTS = [
     title: 'A Tutto Campo – Padel Inclusivo',
     eyebrow: 'Un corso di padel inclusivo per tutti',
     date: '2026-09-01',
-    dateLabel: 'Da settembre 2026',
+    dateLabel: 'Da settembre 2026 (EVENTO CONCLUSO)',
     time: 'Due sessioni a settimana, 1 ora ciascuna',
     location: "Tennis Club Vigna Fiorita, Via Quarto Sant'Antonio SNC, Ciampino (RM)",
     type: 'Sport',
