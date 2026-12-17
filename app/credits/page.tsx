@@ -92,7 +92,7 @@ export default function CreditsPage() {
                   e-commerce Shopify, app mobile e software su misura. Per conoscere meglio il
                   lavoro dello studio è disponibile il sito ufficiale di{' '}
                   <a
-                    href="https://2morrowlabs.com"
+                    href="https://2morrowlabs.com/case-studies/rete-italiana-disabili"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-accent-sky hover:underline"
