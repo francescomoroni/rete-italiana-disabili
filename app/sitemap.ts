@@ -21,6 +21,7 @@ const STATIC_ROUTES: {
   { path: '/trasparenza', changeFrequency: 'yearly', priority: 0.5 },
   { path: '/privacy', changeFrequency: 'yearly', priority: 0.3 },
   { path: '/cookie', changeFrequency: 'yearly', priority: 0.3 },
+  { path: '/credits', changeFrequency: 'yearly', priority: 0.4 },
 ]
 
 export default function sitemap(): MetadataRoute.Sitemap {

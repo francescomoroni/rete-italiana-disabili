@@ -110,14 +110,12 @@ export default function Footer() {
             Fatto con
             <Heart className="w-3 h-3 text-accent-coral" aria-hidden="true" />
             per l&apos;inclusione da{' '}
-            <a
-              href="https://2morrowlabs.com/"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/credits"
               className="text-white/60 hover:text-white transition-colors underline-offset-2 hover:underline"
             >
               2morrowLabs
-            </a>
+            </Link>
           </p>
         </div>
       </div>
