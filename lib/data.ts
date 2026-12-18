@@ -44,6 +44,81 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
+    id: 'cena-natale-2026',
+    slug: 'cena-natale-2026',
+    title:
+      'Grande successo per la Cena di Natale 2026 di Rete Italiana Disabili APS: comunità, inclusione e tanta festa',
+    category: 'Inclusione',
+    categoryColor: 'coral',
+    tags: ['inclusione', 'comunità', 'famiglia'],
+    year: '2026',
+    description:
+      'Un’occasione speciale di incontro e condivisione per le nostre famiglie, tra giochi di gruppo, balli e la tradizionale tombola natalizia ricca di premi.',
+    image: '/images/home/eventi/natale26/image-7.webp',
+    href: '/progetti/cena-natale-2026',
+    featured: true,
+    partners: [
+      'Maison Nobela Miravea',
+      'Baron Cafè',
+      'Abcdesign',
+      'DEM / iperDEM',
+      'Conad',
+      'Nina Lush',
+      'Gioielleria Dogale di Venezia',
+      'Artisti del Divertimento',
+    ],
+    fullDescription: [
+      'Una serata all’insegna della leggerezza, della condivisione e del calore umano: la Cena di Natale di Rete Italiana Disabili APS ha riunito numerose famiglie in un clima di festa autentica, confermando ancora una volta quanto il fare rete e lo stare insieme rappresentino il cuore della nostra associazione.',
+      'Tra momenti di convivialità, giochi di gruppo che hanno coinvolto grandi e piccoli e l’energia contagiosa dell’animazione, il momento più atteso è stato la nostra tombola natalizia, che ha visto numerosissimi vincitori e tantissimi premi assegnati tra sorrisi, suspense ed entusiasmo.',
+      'La riuscita dell’iniziativa è stata resa possibile anche grazie al prezioso contributo di realtà, aziende e attività che hanno scelto di sostenere i premi della serata e camminare al nostro fianco: Maison Nobela Miravea, Baron Cafè, Abcdesign, DEM / iperDEM, Conad, Nina Lush e Gioielleria Dogale di Venezia.',
+      'Un ringraziamento speciale va inoltre ad Artisti del Divertimento, che con la loro energia hanno animato la festa facendo ballare, muovere e divertire tutti i partecipanti.',
+      'Ma il grazie più grande va alle nostre famiglie, che con la loro presenza, il loro affetto e la loro partecipazione rendono ogni appuntamento un vero momento di comunità e appartenenza.',
+      'Dalle nostre famiglie a tutte le vostre, l’augurio più sincero di un sereno Buon Natale.',
+    ],
+    gallery: [
+      {
+        src: '/images/home/eventi/natale26/image-1.webp',
+        alt: 'Partecipanti in festa durante la Cena di Natale 2026',
+      },
+      {
+        src: '/images/home/eventi/natale26/image-2.webp',
+        alt: 'Consegna di un premio della tombola natalizia alla Cena di Natale 2026',
+      },
+      {
+        src: '/images/home/eventi/natale26/image-3.webp',
+        alt: 'Famiglie a tavola durante la Cena di Natale 2026, con le cartelle della tombola',
+      },
+      {
+        src: '/images/home/eventi/natale26/image-4.webp',
+        alt: 'Foto di gruppo di famiglie e partecipanti alla Cena di Natale 2026',
+      },
+      {
+        src: '/images/home/eventi/natale26/image-5.webp',
+        alt: 'Balli e animazione durante la Cena di Natale 2026',
+      },
+      {
+        src: '/images/home/eventi/natale26/image-6.webp',
+        alt: 'Famiglie e partecipanti che ballano insieme alla Cena di Natale 2026',
+      },
+      {
+        src: '/images/home/eventi/natale26/image-7.webp',
+        alt: 'Il gruppo di Rete Italiana Disabili in festa durante la Cena di Natale 2026',
+      },
+      {
+        src: '/images/home/eventi/natale26/image-8.webp',
+        alt: 'Un partecipante in abito natalizio alla Cena di Natale 2026',
+      },
+      {
+        src: '/images/home/eventi/natale26/image-9.webp',
+        alt: 'Bambine al tavolo durante la Cena di Natale 2026',
+      },
+      {
+        src: '/images/home/eventi/natale26/image-10.webp',
+        alt: 'La sala allestita per la Cena di Natale 2026 di Rete Italiana Disabili APS',
+      },
+    ],
+  },
+  {
     id: 'castelporziano',
     slug: 'castelporziano',
     title: 'Alla scoperta della Tenuta Presidenziale di Castelporziano',
@@ -709,6 +784,28 @@ export const PROJECTS: Project[] = [
 ]
 
 export const EVENTS = [
+  {
+    id: 'recap-2026',
+    title: 'Uno sguardo al 2026: il cammino di Rete Italiana Disabili',
+    eyebrow: 'Recap 2026',
+    date: '2026-12-18',
+    dateLabel: 'Dicembre 2026',
+    time: 'Recap Attività 2026',
+    location: 'Online',
+    type: 'Comunità',
+    description:
+      'Dietro ogni progetto e ogni evento ci sono le persone, le loro storie e la determinazione di non lasciare indietro nessuno. Ripercorriamo insieme i momenti più significativi del 2026: immagini che raccontano il nostro impegno quotidiano e ci danno la spinta per le sfide del nuovo anno.',
+    image: '/images/projects/recap26/recap26.webp',
+    imageAlt:
+      'Copertina del video di recap 2026 di Rete Italiana Disabili: 2026 è stato per noi un anno ricco di progetti e di emozioni',
+    featured: true,
+    video: '/images/projects/recap26/recap26.mp4',
+    videoAsMedia: true,
+    videoCaption: 'Il video di recap del 2026',
+    ctaPrimary: { label: 'Scopri i progetti', href: '/progetti' },
+    upcoming: true,
+    showOnHome: true,
+  },
   {
     id: 'castelporziano',
     title: 'Alla scoperta della Tenuta Presidenziale di Castelporziano',
